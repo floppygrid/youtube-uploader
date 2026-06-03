@@ -1,0 +1,8 @@
+client_secrets.json
+token_*.json
+upload_results.csv
+*.pyc
+__pycache__/
+.DS_Store
+videos bookspagesandrain/
+videos fairytalefair/

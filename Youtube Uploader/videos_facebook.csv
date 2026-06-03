@@ -1,0 +1,4 @@
+file,title,description,content_category,schedule_time,published
+my_video.mp4,My First Video,A short description of the video.,ENTERTAINMENT,,true
+another_video.mp4,Another Video,Description here. #cozy #books,LIFESTYLE,2026-06-01T10:00:00Z,
+draft_video.mp4,Draft Video,This one stays as a draft until I publish it manually.,OTHER,,draft
